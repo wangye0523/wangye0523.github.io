@@ -102,6 +102,7 @@ My current research examines three sources of complexity in real-world AI: indiv
 
 **Principal Investigator**
 
+- **2026-2029:** Chongqing Natural Science Foundation Key Project, *Multimodal Perception for Intelligent Robotic Inspection in Confined Spaces*, **Co-Pi**
 - **2024–2026:** NSFC Young Scientists Fund (62306056), *Controllable Dialogue Generation with Implicit Emotion and Continuous Intent Modeling*.
 - **2024–2026:** Chongqing Energy Big Data Center, Contract Research Project.
 - **2022–2023:** Chongqing Returned Overseas Scholars Innovation and Entrepreneurship Support Program, *Dialogue Generation with Multi-Granularity Feature Representations*.
