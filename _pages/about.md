@@ -205,7 +205,7 @@ My current research examines three sources of complexity in real-world AI: indiv
 <span id="J1"></span>**[J1]** **Ye Wang**, Xinxiang Zhang, Mi Lu, Han Wang, and Yoonsuck Choe. **Attention Augmentation with Multi-Residual in Bidirectional LSTM.** *Neurocomputing*, 2020.
 
 ## Conference Papers
-<span id="C9"></span>**[C9]** Tiancheng Xiang, Xi He, Xingyu Lu, Xiao Li, **Ye Wang**, and Yanbing Liu. **UrbanHPD: Multimodal Urban Region Representation Learning via Hierarchical Prototype-Assignment Distillation.** *AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
+<span id="C9"></span>**[C9]** Tiancheng Xiang, Xi He, Xingyu Lu, Xiao Li, **Ye Wang**, and Yanbing Liu. **UrbanHPD: Multimodal Urban Region Representation Learning via Hierarchical Prototype-Assignment Distillation.** *Association for the Advancement of Artificial Intelligence (AAAI)*, 2027.
 
 <span id="C8"></span>**[C8]** Xinzhe Wang, Fei Tao, Jiang Xie, Hong Yu and **Ye Wang**. **When Evidence Conflicts: Reliability-aware Meta-review Generation.** *2026 Conference on Empirical Methods in Natural Language Processing (EMNLP), Findings*, 2026. [[paper](https://aclanthology.org/2026.findings-emnlp.746)][[code](https://github.com/Wangxz729/reliability-aware-meta-review)]
 
