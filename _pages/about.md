@@ -23,7 +23,7 @@ redirect_from:
 
 Ye Wang is an Associate Professor in the School of Artificial Intelligence at [Chongqing University of Posts and Telecommunications](https://english.cqupt.edu.cn/) (CQUPT). He received his Ph.D. in Computer Engineering from [Texas A&M University](https://engineering.tamu.edu/ce/index.html) and previously worked as a Research Scientist at [Samsung Research America](https://sra.samsung.com/).
 
-His research focuses on **human-centered cognitive AI**, with an emphasis on understanding human states, aligning with human preferences, and reasoning under uncertainty. His long-term goal is to develop AI systems that can make appropriate decisions for each individual across different real-world situations. He has served as principal investigator for projects supported by the National Natural Science Foundation of China and provincial research programs. He has published in leading journals and conferences, including IEEE TIP, TAFFC, TKDE, TASLP, TCSVT, ICML, and ICLR. His work has received **ICML 2026 Spotlight (Top 2.2%)**, the **Best Student Paper Award at NCAA 2026**, the **Best Conference Paper Award at Brain Informatics 2024**, and a **Best Paper Candidate recognition at IEEE ISPCE-ASIA 2023**.
+His research focuses on **human-centered cognitive AI**, with an emphasis on understanding human states, aligning with human preferences, and reasoning under uncertainty. His long-term goal is to develop AI systems that can make appropriate decisions for each individual across different real-world situations. He has served as principal investigator for projects supported by the National Natural Science Foundation of China and provincial research programs. He has published in leading journals and conferences, including IEEE TIP, TAFFC, TKDE, TASLP, TCSVT, ICML, ICLR, AAAI, and EMNLP. His work has received **ICML 2026 Spotlight (Top 2.2%)**, the **Best Student Paper Award at NCAA 2026**, the **Best Conference Paper Award at Brain Informatics 2024**, and a **Best Paper Candidate recognition at IEEE ISPCE-ASIA 2023**.
 
 He is deeply committed to student mentorship. His students have received national innovation awards and major prizes in the Challenge Cup, RoboCom, and the MCM/ICM. His graduates have joined leading technology companies such as Tencent, ByteDance, and Xiaohongshu, or continued their studies at universities including the University of Michigan and Zhejiang University.
 
@@ -45,6 +45,8 @@ He is deeply committed to student mentorship. His students have received nationa
 
 
 # News
+
+- **2026.12:** UrbanHPD was accepted at AAAI 2027. 
 - **2026.08:** When Evidence Conflicts was accepted to Findings of EMNLP 2026. [[paper](https://aclanthology.org/2026.findings-emnlp.746)][[code](https://github.com/Wangxz729/reliability-aware-meta-review)]
 - **2026.08:** EnDist was accepted by IEEE Transactions on Knowledge and Data Engineering (TKDE). [[paper](https://ieeexplore.ieee.org/document/11627428)] [[code](https://github.com/hegy1024/EnDist)]
 - **2026.07:** NLG-Gen received the Best Student Paper Award at NCAA 2026. [[conference](https://aaci.org.hk/ncaa2026/)][[code](https://alksmxkq.github.io/NLG-Gen/)]
@@ -119,7 +121,8 @@ My current research examines three sources of complexity in real-world AI: indiv
 # Academic Service
 
 ## Editorial Service
-- **Associate Editor**, Journal of Real-Time Image Processing, Springer Nature, 2026--present.
+- **Senior Editor (incoming)**, Journal of Real-Time Image Processing, Springer Nature, 2027--present. [[link](https://link.springer.com/journal/11554/editorial-board)]
+- **Associate Editor**, Journal of Real-Time Image Processing, Springer Nature, 2026.
 - **Young Editorial Board Member**, CAAI Transactions on Intelligent Systems, 2026--present.
 - **Guest Editor**, Special Issue, Advances in Intelligent Transportation Systems Based on Sensor Fusion, Sensors, 2024--2025. [[link](https://www.mdpi.com/journal/sensors/special_issues/R4X826392X)]
 
@@ -202,6 +205,8 @@ My current research examines three sources of complexity in real-world AI: indiv
 <span id="J1"></span>**[J1]** **Ye Wang**, Xinxiang Zhang, Mi Lu, Han Wang, and Yoonsuck Choe. **Attention Augmentation with Multi-Residual in Bidirectional LSTM.** *Neurocomputing*, 2020.
 
 ## Conference Papers
+<span id="C9"></span>**[C9]** Tiancheng Xiang, Xi He, Xingyu Lu, Xiao Li, **Ye Wang**, and Yanbing Liu. **UrbanHPD: Multimodal Urban Region Representation Learning via Hierarchical Prototype-Assignment Distillation.** *AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
+
 <span id="C8"></span>**[C8]** Xinzhe Wang, Fei Tao, Jiang Xie, Hong Yu and **Ye Wang**. **When Evidence Conflicts: Reliability-aware Meta-review Generation.** *2026 Conference on Empirical Methods in Natural Language Processing (EMNLP), Findings*, 2026. [[paper](https://aclanthology.org/2026.findings-emnlp.746)][[code](https://github.com/Wangxz729/reliability-aware-meta-review)]
 
 <span id="C7"></span>**[C7]** **Ye Wang**, Maocai Dai, Jiang Xie, Xiuli Bi, Fei Tao, Xiao Li, and Hong Yu. **When Attributes Disagree: Gradient Conflict in Image Aesthetic Assessment.** *International Conference on Machine Learning (ICML)*, 2026. **Spotlight, Top 2.2%.** [[paper](https://proceedings.mlr.press/v306/wang26aj.html)] [[code](https://github.com/Dahat364/AGREE)]
